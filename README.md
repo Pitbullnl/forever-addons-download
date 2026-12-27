@@ -17,7 +17,8 @@ Do you still have the first version of the updater, with only an **Update** butt
 - It works on Windows 10 and 11 and needs nothing else installed.
 - It starts with Windows and sits beside the clock, as a dark icon with a gold arrow. Double-click it to see what is installed.
 - To remove it, open **Settings > Apps** in Windows and uninstall **Forever Addons Updater**. Your addons stay.
-- It installs PartyQuestSync, AltLedger, GearLedger, LeanUI, DungeonLedger, BookLedger, BuffReminder and ItemLock. Your other addons and your settings are left alone.
+- It installs PartyQuestSync, AltLedger, GearLedger, LeanUI, DungeonLedger, BookLedger, BuffReminder, ItemLock and FishingLedger. Your other addons and your settings are left alone.
+- Do you use Fishing Buddy? Leave it on the first time you log in with FishingLedger: it copies your catches and then asks to turn Fishing Buddy off.
 - It also installs [QuestieDB](https://github.com/Questie/QuestieDB), made by the Questie team, straight from their own page. If you already have it, the updater asks before replacing it, and never does so on its own.
 - AtlasLoot Continued adds loot for some bosses. It is optional, and you install it separately.
 - Could it not find WoW? Click **Choose folder** and pick the folder named "World of Warcraft".
